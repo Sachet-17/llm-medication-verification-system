@@ -1,0 +1,51 @@
+# Sample Test Cases for Medication Verification
+
+## Text Input Examples (Copy and paste these)
+
+### Test Case 1: Simple Medication List
+Patient should take Aspirin 81mg once daily and Metformin 500mg twice daily with meals.
+
+### Test Case 2: Detailed Prescription
+Rx for John Doe:
+- Aspirin 81mg, take one tablet by mouth once daily
+- Metformin 500mg, take one tablet twice daily with meals
+- Lisinopril 10mg, take one tablet once daily in the morning
+Duration: Continue as directed
+
+### Test Case 3: Multiple Medications
+Medications prescribed:
+1. Atorvastatin 20mg at bedtime
+2. Amoxicillin 500mg three times daily for 7 days
+3. Omeprazole 20mg once daily before breakfast
+
+### Test Case 4: With Instructions
+Prescription:
+- Aspirin 81mg - Take one tablet daily with food
+- Metformin 500mg - Take one tablet twice daily, morning and evening, with meals
+- Lisinopril 10mg - Take one tablet once daily, may cause dizziness
+
+### Test Case 5: Complex Prescription
+Patient: Jane Smith
+Date: 2024-01-15
+Prescribed medications:
+1. Aspirin 325mg - One tablet daily for heart health
+2. Metformin 850mg - One tablet twice daily, start with lower dose
+3. Atorvastatin 40mg - Take at bedtime
+4. Amoxicillin 875mg - Twice daily for 10 days for infection
+
+## What to Test
+
+1. **Text Extraction**: Paste any of the above into the text input
+2. **Handwritten**: Write one of these on paper, take a photo, upload
+3. **Audio**: Record yourself reading one of these, upload the audio file
+4. **PDF**: Create a PDF with one of these texts, upload
+
+## Expected Results
+
+The system should:
+- Extract medication names (Aspirin, Metformin, etc.)
+- Extract dosages (81mg, 500mg, etc.)
+- Extract frequencies (once daily, twice daily, etc.)
+- Show confidence scores
+- Display processing time
+

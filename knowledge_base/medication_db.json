@@ -1,0 +1,71 @@
+{
+  "medications": [
+    {
+      "name": "Aspirin",
+      "generic_name": "Acetylsalicylic acid",
+      "common_dosages": ["81mg", "325mg", "650mg"],
+      "common_frequencies": ["Once daily", "Twice daily", "As needed"],
+      "common_routes": ["Oral"],
+      "indications": ["Pain relief", "Fever reduction", "Blood clot prevention"],
+      "contraindications": ["Active bleeding", "Peptic ulcer disease", "Allergy to salicylates"],
+      "drug_interactions": ["Warfarin", "Ibuprofen", "ACE inhibitors"],
+      "side_effects": ["Stomach upset", "Bleeding risk", "Reye's syndrome in children"]
+    },
+    {
+      "name": "Metformin",
+      "generic_name": "Metformin hydrochloride",
+      "common_dosages": ["500mg", "850mg", "1000mg"],
+      "common_frequencies": ["Twice daily", "Three times daily"],
+      "common_routes": ["Oral"],
+      "indications": ["Type 2 diabetes", "Polycystic ovary syndrome"],
+      "contraindications": ["Kidney disease", "Lactic acidosis", "Severe liver disease"],
+      "drug_interactions": ["Alcohol", "Contrast dye", "Cimetidine"],
+      "side_effects": ["Nausea", "Diarrhea", "Lactic acidosis"]
+    },
+    {
+      "name": "Lisinopril",
+      "generic_name": "Lisinopril",
+      "common_dosages": ["5mg", "10mg", "20mg", "40mg"],
+      "common_frequencies": ["Once daily"],
+      "common_routes": ["Oral"],
+      "indications": ["Hypertension", "Heart failure", "Post-MI"],
+      "contraindications": ["Pregnancy", "Bilateral renal artery stenosis", "Angioedema history"],
+      "drug_interactions": ["Potassium supplements", "Lithium", "NSAIDs"],
+      "side_effects": ["Dry cough", "Hyperkalemia", "Dizziness"]
+    },
+    {
+      "name": "Atorvastatin",
+      "generic_name": "Atorvastatin calcium",
+      "common_dosages": ["10mg", "20mg", "40mg", "80mg"],
+      "common_frequencies": ["Once daily"],
+      "common_routes": ["Oral"],
+      "indications": ["High cholesterol", "Cardiovascular disease prevention"],
+      "contraindications": ["Active liver disease", "Pregnancy", "Lactation"],
+      "drug_interactions": ["Grapefruit juice", "Cyclosporine", "Gemfibrozil"],
+      "side_effects": ["Muscle pain", "Liver enzyme elevation", "Memory problems"]
+    },
+    {
+      "name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "common_dosages": ["250mg", "500mg", "875mg"],
+      "common_frequencies": ["Twice daily", "Three times daily"],
+      "common_routes": ["Oral"],
+      "indications": ["Bacterial infections", "Respiratory infections", "UTI"],
+      "contraindications": ["Penicillin allergy", "Infectious mononucleosis"],
+      "drug_interactions": ["Probenecid", "Oral contraceptives", "Warfarin"],
+      "side_effects": ["Diarrhea", "Nausea", "Allergic reactions"]
+    },
+    {
+      "name": "Omeprazole",
+      "generic_name": "Omeprazole",
+      "common_dosages": ["20mg", "40mg"],
+      "common_frequencies": ["Once daily", "Twice daily"],
+      "common_routes": ["Oral"],
+      "indications": ["GERD", "Peptic ulcer", "Zollinger-Ellison syndrome"],
+      "contraindications": ["Hypersensitivity"],
+      "drug_interactions": ["Warfarin", "Clopidogrel", "Methotrexate"],
+      "side_effects": ["Headache", "Diarrhea", "Vitamin B12 deficiency"]
+    }
+  ]
+}
+

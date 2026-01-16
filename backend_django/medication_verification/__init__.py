@@ -1,0 +1,2 @@
+# Medication verification Django app
+
